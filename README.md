@@ -10,9 +10,9 @@ Honours BBA, Information Communication Technology, St. Clair College.
 <tr>
 <td width="50%" valign="top">
 
-### [Bank Complaint Triage](https://github.com/ssefval-hue/bank-complaint-triage)
+### [Bank Complaint Triage](https://github.com/youssefdaghache/bank-complaint-triage)
 
-<a href="https://ssefval-hue.github.io/bank-complaint-triage/"><img src="https://raw.githubusercontent.com/ssefval-hue/bank-complaint-triage/main/docs/triage.jpg" alt="Complaint triage screen" width="100%"></a>
+<a href="https://youssefdaghache.github.io/bank-complaint-triage/"><img src="https://raw.githubusercontent.com/youssefdaghache/bank-complaint-triage/main/docs/triage.jpg" alt="Complaint triage screen" width="100%"></a>
 
 Sends bank complaints to the right desk, flags risk, and hands uncertain cases to a person.
 
@@ -20,16 +20,16 @@ Sends bank complaints to the right desk, flags risk, and hands uncertain cases t
 - Runs entirely in the browser, so complaint text stays on the device
 - Limits and missed goals are written up in the README
 
-**[Try the live demo](https://ssefval-hue.github.io/bank-complaint-triage/)**
+**[Try the live demo](https://youssefdaghache.github.io/bank-complaint-triage/)**
 
 `Python` `scikit-learn` `JavaScript`
 
 </td>
 <td width="50%" valign="top">
 
-### [IT Incident Tracker](https://github.com/ssefval-hue/it-incident-tracker)
+### [IT Incident Tracker](https://github.com/youssefdaghache/it-incident-tracker)
 
-<a href="https://github.com/ssefval-hue/it-incident-tracker"><img src="https://raw.githubusercontent.com/ssefval-hue/it-incident-tracker/main/docs/screenshots/status-board.png" alt="Incident tracker status board" width="100%"></a>
+<a href="https://github.com/youssefdaghache/it-incident-tracker"><img src="https://raw.githubusercontent.com/youssefdaghache/it-incident-tracker/main/docs/screenshots/status-board.png" alt="Incident tracker status board" width="100%"></a>
 
 My capstone: a help desk for the gaming PCs in the St. Clair College Esports Nexus, built on ITIL practice.
 
@@ -37,7 +37,7 @@ My capstone: a help desk for the gaming PCs in the St. Clair College Esports Nex
 - Workflow rules and the audit trail are enforced in the database
 - 36 automated tests and no external libraries
 
-**[See the screenshots](https://github.com/ssefval-hue/it-incident-tracker#screenshots)**
+**[See the screenshots](https://github.com/youssefdaghache/it-incident-tracker#screenshots)**
 
 `Python` `SQL` `SQLite` `ITIL`
 
